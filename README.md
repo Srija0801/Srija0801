@@ -176,16 +176,19 @@ A distributed data processing project for analyzing large-scale network traffic 
 ---
 
 
-## 📈 GitHub Analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Srija0801&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srija0801&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" alt="Top Languages" />
-</p>
+## 📈 GitHub Analytics
 
 <p align="center">
   <img width="90%" src="https://streak-stats.demolab.com?user=Srija0801&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/Srija0801">
+    <img src="https://img.shields.io/badge/GitHub-View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
+  </a>
+</p>
+
 
 ---
 
