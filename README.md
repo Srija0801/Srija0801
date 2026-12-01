@@ -12,22 +12,22 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering at **IIIT Kottayam**.
-- 💻 Passionate about Software Engineering, Full Stack Development, and building scalable applications.
-- 🚀 Completed a Full Stack Development Internship at **LeadingIndia.AI**.
-- 🔧 Experienced in developing REST APIs, authentication systems, database-driven applications, and real-time systems.
-- 🧠 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
-- 🔬 Worked on projects involving BiRNN-based Network Intrusion Detection and YOLOv8-based Object Detection.
-- 💡 Solved **200+ problems on LeetCode**.
-- 🌱 Continuously learning DSA, System Design, and emerging technologies.
+- Pursuing B.Tech in Computer Science and Engineering at **IIIT Kottayam**.
+- Passionate about Software Engineering, Full Stack Development, and building scalable applications.
+- Completed a Full Stack Development Internship at **LeadingIndia.AI**.
+- Experienced in developing REST APIs, authentication systems, database-driven applications, and real-time systems.
+- Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
+- Worked on projects involving BiRNN-based Network Intrusion Detection and YOLOv8-based Object Detection.
+- Solved **200+ problems on LeetCode**.
+- Continuously learning DSA, System Design, and emerging technologies.
 
 I enjoy learning by building, exploring new technologies, and solving real-world engineering problems.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 ### Programming Languages
 
@@ -84,9 +84,9 @@ I enjoy learning by building, exploring new technologies, and solving real-world
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 💻 Software Engineering & Application Development
+###  Software Engineering & Application Development
 
 #### 1. [CipherExam – Secure Exam Paper Distribution System](https://github.com/Srija0801/CipherExam)
 
@@ -126,7 +126,7 @@ A task management application with secure user authentication and personal task 
 
 ---
 
-### 🧠 AI / Machine Learning & Computer Vision
+###  AI / Machine Learning & Computer Vision
 
 #### 5. [Context-Aware Network Intrusion Detection Using BiRNN-SA](https://github.com/Srija0801/BiRNN-SA)
 
@@ -150,7 +150,7 @@ A computer vision project focused on helmet detection using lightweight YOLOv8 a
 
 ---
 
-### 📊 Big Data & Analytics
+###  Big Data & Analytics
 
 #### 7. [Large-Scale Network Traffic Analysis](https://github.com/Srija0801/Large-Scale-Network-Traffic-Analysis-Using-HDFS-Pig-and-Hive)
 
@@ -164,7 +164,7 @@ A distributed data processing project for analyzing large-scale network traffic 
 
 ---
 
-## 💼 Experience
+##  Experience
 
 **Full-Stack Developer Intern — LeadingIndia.AI**
 
@@ -175,20 +175,21 @@ A distributed data processing project for analyzing large-scale network traffic 
 
 ---
 
+
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Srija0801&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srija0801&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Srija0801&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srija0801&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=Srija0801&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=Srija0801&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
 
-## 🏆 Achievements & Coding
+##  Achievements & Coding
 
 - Solved **200+ LeetCode problems**.
 - Completed a Full Stack Development Internship at LeadingIndia.AI.
@@ -213,9 +214,9 @@ A distributed data processing project for analyzing large-scale network traffic 
 </p>
 
 <p align="center">
-  💡 <b>Code. Learn. Build. Innovate.</b>
+   <b>Code. Learn. Build. Innovate.</b>
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Let's connect and build something amazing.
+   Thanks for visiting my profile! Let's connect and build something amazing.
 </p>
