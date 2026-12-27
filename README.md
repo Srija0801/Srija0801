@@ -130,16 +130,19 @@ A full-stack hotel reservation platform with booking and payment functionality.
 
 🔗 [GitHub Repository](https://github.com/Srija0801/iStayz)
 
-### 4. Authentication Todo App
+### 4. [Linklytics – URL Shortener & Analytics Platform](https://github.com/Srija0801/Linklytics)
 
-A task management application with secure user authentication and personal task management.
+A full-stack URL shortening platform with secure authentication, link management, and click analytics.
 
-- Developed an authentication-based task management application.
-- Implemented user-specific task management functionality.
+- Developed a URL shortening system using NanoID to generate unique short codes.
+- Implemented secure user registration and login using JWT authentication.
+- Designed MongoDB schemas for users, URLs, and click tracking using Mongoose.
+- Built RESTful APIs for URL creation, management, redirection, and analytics.
+- Integrated URL validation, expiration handling, and security middleware using Zod, Helmet, and CORS.
 
-**Tech Stack:** JavaScript, Web Development, Authentication.
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, Mongoose, JWT, NanoID, Zod.
 
-🔗 [GitHub Repository](https://github.com/Srija0801/authentication-todo-app)
+🔗 [GitHub Repository](https://github.com/Srija0801/Linklytics)
 
 ---
 
